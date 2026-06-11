@@ -1,0 +1,14 @@
+langchain
+ipykernel # to work with jupyter notebook
+langchain_community # to load libraries from langchain
+pyPDF # to read pdf files 
+bs4 # library for scrapping task 
+
+arxiv #its an website where research paper and  data source 
+
+PyMuPDF 
+wikipedia
+langchain-text-splitters # for all types of text splitting techniques
+
+python-dotenv #to import all  env
+langchain-openai
