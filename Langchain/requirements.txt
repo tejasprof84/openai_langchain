@@ -12,3 +12,5 @@ langchain-text-splitters # for all types of text splitting techniques
 
 python-dotenv #to import all  env
 langchain-openai
+scikit-learn
+chromadb
