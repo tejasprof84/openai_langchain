@@ -14,3 +14,4 @@ python-dotenv #to import all  env
 langchain-openai
 scikit-learn
 chromadb
+ollama
